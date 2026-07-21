@@ -19,7 +19,7 @@
         </axis>
     </axes>
     <sources>
-        <source familyname="Gentium" filename="masters/Gentium-Italic.ufo" name="Gentium Regular" stylename="Italic">
+        <source familyname="GentiRumi" filename="masters/Gentium-Italic.ufo" name="GentiRumi Regular" stylename="Italic">
             <lib copy="1" />
             <groups copy="1" />
             <features copy="1" />
@@ -30,7 +30,7 @@
                 <dimension name="custom" xvalue="0.000000" />
             </location>
         </source>
-        <source familyname="Gentium" filename="masters/Gentium-ExtraBoldItalic.ufo" name="Gentium ExtraBold" stylename="ExtraBold Italic">
+        <source familyname="GentiRumi" filename="masters/Gentium-ExtraBoldItalic.ufo" name="GentiRumi ExtraBold" stylename="ExtraBold Italic">
             <location>
                 <dimension name="weight" xvalue="800.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -39,7 +39,7 @@
         </source>
     </sources>
     <instances>
-        <instance familyname="Gentium" filename="instances/Gentium-Italic.ufo" name="Gentium Italic" stylename="Italic" postscriptfontname="Gentium-Italic">
+        <instance familyname="GentiRumi" filename="instances/Gentium-Italic.ufo" name="GentiRumi Italic" stylename="Italic" postscriptfontname="GentiRumi-Italic">
             <location>
                 <dimension name="weight" xvalue="400.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -48,7 +48,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium" filename="instances/Gentium-MediumItalic.ufo" name="Gentium Medium Italic" stylename="Medium Italic" postscriptfontname="Gentium-MediumItalic">
+        <instance familyname="GentiRumi" filename="instances/Gentium-MediumItalic.ufo" name="GentiRumi Medium Italic" stylename="Medium Italic" postscriptfontname="GentiRumi-MediumItalic">
             <location>
                 <dimension name="weight" xvalue="500.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -57,7 +57,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium" filename="instances/Gentium-SemiBoldItalic.ufo" name="Gentium SemiBold Italic" stylename="SemiBold Italic" postscriptfontname="Gentium-SemiBoldItalic">
+        <instance familyname="GentiRumi" filename="instances/Gentium-SemiBoldItalic.ufo" name="GentiRumi SemiBold Italic" stylename="SemiBold Italic" postscriptfontname="GentiRumi-SemiBoldItalic">
             <location>
                 <dimension name="weight" xvalue="600.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -66,7 +66,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium" filename="instances/Gentium-BoldItalic.ufo" name="Gentium Bold Italic" stylename="Bold Italic" postscriptfontname="Gentium-BoldItalic">
+        <instance familyname="GentiRumi" filename="instances/Gentium-BoldItalic.ufo" name="GentiRumi Bold Italic" stylename="Bold Italic" postscriptfontname="GentiRumi-BoldItalic">
             <location>
                 <dimension name="weight" xvalue="700.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -75,7 +75,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium" filename="instances/Gentium-ExtraBoldItalic.ufo" name="Gentium ExtraBold Italic" stylename="ExtraBold Italic" postscriptfontname="Gentium-ExtraBoldItalic">
+        <instance familyname="GentiRumi" filename="instances/Gentium-ExtraBoldItalic.ufo" name="GentiRumi ExtraBold Italic" stylename="ExtraBold Italic" postscriptfontname="GentiRumi-ExtraBoldItalic">
             <location>
                 <dimension name="weight" xvalue="800.000000" />
                 <dimension name="width" xvalue="100.000000" />

@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="RumiFractionOneHalf" format="2">
+  <advance width="1047"/>
+  <unicode hex="10E7B"/>
+  <note>Generated from Noto Sans Symbols 2 v2.008 Rumi SVG source (SIL OFL 1.1); edit the SVG source, not this GLIF.</note>
+  <outline>
+    <contour>
+      <point x="627" y="272" type="line"/>
+      <point x="627" y="420"/>
+      <point x="495" y="533"/>
+      <point x="495" y="572" type="curve"/>
+      <point x="495" y="628"/>
+      <point x="770" y="741"/>
+      <point x="947" y="806" type="curve"/>
+      <point x="899" y="937" type="line"/>
+      <point x="602" y="828"/>
+      <point x="355" y="681"/>
+      <point x="355" y="572" type="curve"/>
+      <point x="355" y="482"/>
+      <point x="487" y="374"/>
+      <point x="487" y="275" type="curve"/>
+      <point x="487" y="211"/>
+      <point x="437" y="157"/>
+      <point x="333" y="157" type="curve"/>
+      <point x="272" y="157"/>
+      <point x="232" y="185"/>
+      <point x="193" y="227" type="curve"/>
+      <point x="100" y="131" type="line"/>
+      <point x="162" y="57"/>
+      <point x="245" y="25"/>
+      <point x="333" y="25" type="curve"/>
+      <point x="513" y="25"/>
+      <point x="627" y="132"/>
+      <point x="627" y="272" type="curve"/>
+    </contour>
+    <contour>
+      <point x="420" y="808" type="line"/>
+      <point x="420" y="856"/>
+      <point x="381" y="895"/>
+      <point x="333" y="895" type="curve"/>
+      <point x="285" y="895"/>
+      <point x="246" y="856"/>
+      <point x="246" y="808" type="curve"/>
+      <point x="246" y="760"/>
+      <point x="285" y="719"/>
+      <point x="333" y="719" type="curve"/>
+      <point x="381" y="719"/>
+      <point x="420" y="760"/>
+      <point x="420" y="808" type="curve"/>
+    </contour>
+    <contour>
+      <point x="401" y="1058" type="line"/>
+      <point x="401" y="1106"/>
+      <point x="361" y="1145"/>
+      <point x="314" y="1145" type="curve"/>
+      <point x="265" y="1145"/>
+      <point x="226" y="1106"/>
+      <point x="226" y="1058" type="curve"/>
+      <point x="226" y="1010"/>
+      <point x="265" y="971"/>
+      <point x="314" y="971" type="curve"/>
+      <point x="361" y="971"/>
+      <point x="401" y="1010"/>
+      <point x="401" y="1058" type="curve"/>
+    </contour>
+    <contour>
+      <point x="631" y="971" type="line"/>
+      <point x="631" y="1019"/>
+      <point x="591" y="1060"/>
+      <point x="543" y="1060" type="curve"/>
+      <point x="495" y="1060"/>
+      <point x="456" y="1019"/>
+      <point x="456" y="971" type="curve"/>
+      <point x="456" y="923"/>
+      <point x="495" y="884"/>
+      <point x="543" y="884" type="curve"/>
+      <point x="591" y="884"/>
+      <point x="631" y="923"/>
+      <point x="631" y="971" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

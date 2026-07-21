@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="RumiNumberThirty" format="2">
+  <advance width="1272"/>
+  <unicode hex="10E6B"/>
+  <note>Generated from Noto Sans Symbols 2 v2.008 Rumi SVG source (SIL OFL 1.1); edit the SVG source, not this GLIF.</note>
+  <outline>
+    <contour>
+      <point x="349" y="85" type="line"/>
+      <point x="299" y="131"/>
+      <point x="245" y="197"/>
+      <point x="245" y="247" type="curve"/>
+      <point x="245" y="255"/>
+      <point x="248" y="260"/>
+      <point x="254" y="260" type="curve"/>
+      <point x="314" y="260"/>
+      <point x="492" y="98"/>
+      <point x="715" y="98" type="curve"/>
+      <point x="1034" y="98"/>
+      <point x="1172" y="340"/>
+      <point x="1172" y="847" type="curve"/>
+      <point x="1172" y="959"/>
+      <point x="1164" y="1047"/>
+      <point x="1164" y="1082" type="curve"/>
+      <point x="1026" y="1082" type="line"/>
+      <point x="1026" y="1043"/>
+      <point x="1032" y="954"/>
+      <point x="1032" y="847" type="curve"/>
+      <point x="1032" y="416"/>
+      <point x="936" y="238"/>
+      <point x="708" y="238" type="curve"/>
+      <point x="510" y="238"/>
+      <point x="394" y="399"/>
+      <point x="254" y="399" type="curve"/>
+      <point x="165" y="399"/>
+      <point x="100" y="340"/>
+      <point x="100" y="241" type="curve"/>
+      <point x="100" y="155"/>
+      <point x="154" y="67"/>
+      <point x="252" y="-17" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

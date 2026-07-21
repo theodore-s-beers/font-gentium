@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="RumiNumberSeventy" format="2">
+  <advance width="759"/>
+  <unicode hex="10E6F"/>
+  <note>Generated from Noto Sans Symbols 2 v2.008 Rumi SVG source (SIL OFL 1.1); edit the SVG source, not this GLIF.</note>
+  <outline>
+    <contour>
+      <point x="659" y="715" type="line"/>
+      <point x="659" y="858"/>
+      <point x="552" y="965"/>
+      <point x="408" y="965" type="curve"/>
+      <point x="218" y="965"/>
+      <point x="100" y="855"/>
+      <point x="100" y="709" type="curve"/>
+      <point x="100" y="580"/>
+      <point x="203" y="479"/>
+      <point x="364" y="479" type="curve"/>
+      <point x="532" y="479"/>
+      <point x="659" y="578"/>
+      <point x="659" y="715" type="curve"/>
+    </contour>
+    <contour>
+      <point x="246" y="709" type="line"/>
+      <point x="246" y="777"/>
+      <point x="313" y="833"/>
+      <point x="400" y="833" type="curve"/>
+      <point x="470" y="833"/>
+      <point x="512" y="785"/>
+      <point x="512" y="715" type="curve"/>
+      <point x="512" y="656"/>
+      <point x="451" y="611"/>
+      <point x="364" y="611" type="curve"/>
+      <point x="297" y="611"/>
+      <point x="246" y="656"/>
+      <point x="246" y="709" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>GentiRumi scale review</title>
+<style>
+  @font-face {
+    font-family: GentiRumi;
+    src: url("../../results/gentirumi/GentiRumi-Regular.ttf");
+    font-style: normal;
+    font-weight: 400;
+  }
+  @font-face {
+    font-family: GentiRumi;
+    src: url("../../results/gentirumi/GentiRumi-Bold.ttf");
+    font-style: normal;
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: GentiRumi;
+    src: url("../../results/gentirumi/GentiRumi-Italic.ttf");
+    font-style: italic;
+    font-weight: 400;
+  }
+  body { margin: 2rem; color: #171717; font: 16px system-ui, sans-serif; }
+  h1 { font-size: 1.4rem; }
+  h2 { margin-top: 2rem; font-size: 1rem; }
+  .line { font: 72px/1.4 GentiRumi; white-space: nowrap; }
+  .bold { font-weight: 700; }
+  .italic { font-style: italic; }
+  .cells { display: grid; grid-template-columns: repeat(9, minmax(70px, 1fr)); max-width: 1000px; }
+  .cell { border: 1px solid #ddd; text-align: center; }
+  .latin, .rumi { display: block; font: 56px/1.25 GentiRumi; }
+  .label { display: block; color: #777; font: 11px/1.3 system-ui, sans-serif; }
+</style>
+</head>
+<body>
+<h1>GentiRumi scale review — 1470-unit maximum, 100-unit sidebearings</h1>
+
+<h2>Regular numeral-set lines</h2>
+<div class="line" dir="ltr">0123456789</div>
+<div class="line" dir="ltr">&#x10E60;&#x10E61;&#x10E62;&#x10E63;&#x10E64;&#x10E65;&#x10E66;&#x10E67;&#x10E68;</div>
+
+<h2>Bold and italic comparison</h2>
+<div class="line bold" dir="ltr">0123456789 &#x10E60;&#x10E61;&#x10E62;&#x10E63;&#x10E64;&#x10E65;&#x10E66;&#x10E67;&#x10E68;</div>
+<div class="line italic" dir="ltr">0123456789 &#x10E60;&#x10E61;&#x10E62;&#x10E63;&#x10E64;&#x10E65;&#x10E66;&#x10E67;&#x10E68;</div>
+
+<h2>Digits 1–9 in aligned cells</h2>
+<div class="cells">
+  <div class="cell"><span class="latin">1</span><span class="rumi">&#x10E60;</span><span class="label">U+10E60</span></div>
+  <div class="cell"><span class="latin">2</span><span class="rumi">&#x10E61;</span><span class="label">U+10E61</span></div>
+  <div class="cell"><span class="latin">3</span><span class="rumi">&#x10E62;</span><span class="label">U+10E62</span></div>
+  <div class="cell"><span class="latin">4</span><span class="rumi">&#x10E63;</span><span class="label">U+10E63</span></div>
+  <div class="cell"><span class="latin">5</span><span class="rumi">&#x10E64;</span><span class="label">U+10E64</span></div>
+  <div class="cell"><span class="latin">6</span><span class="rumi">&#x10E65;</span><span class="label">U+10E65</span></div>
+  <div class="cell"><span class="latin">7</span><span class="rumi">&#x10E66;</span><span class="label">U+10E66</span></div>
+  <div class="cell"><span class="latin">8</span><span class="rumi">&#x10E67;</span><span class="label">U+10E67</span></div>
+  <div class="cell"><span class="latin">9</span><span class="rumi">&#x10E68;</span><span class="label">U+10E68</span></div>
+</div>
+
+<h2>Remaining Rumi symbols, isolated in logical order</h2>
+<div class="line" dir="ltr">
+  &#x10E69; &#x10E6A; &#x10E6B; &#x10E6C; &#x10E6D; &#x10E6E; &#x10E6F; &#x10E70;
+  &#x10E71; &#x10E72; &#x10E73; &#x10E74; &#x10E75; &#x10E76; &#x10E77; &#x10E78;
+  &#x10E79; &#x10E7A; &#x10E7B; &#x10E7C; &#x10E7D; &#x10E7E;
+</div>
+</body>
+</html>

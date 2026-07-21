@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="RumiFractionOneQuarter" format="2">
+  <advance width="1595"/>
+  <unicode hex="10E7C"/>
+  <note>Generated from Noto Sans Symbols 2 v2.008 Rumi SVG source (SIL OFL 1.1); edit the SVG source, not this GLIF.</note>
+  <outline>
+    <contour>
+      <point x="1439" y="1206" type="line"/>
+      <point x="1342" y="1305" type="line"/>
+      <point x="911" y="880"/>
+      <point x="498" y="441"/>
+      <point x="100" y="-17" type="curve"/>
+      <point x="204" y="-109" type="line"/>
+      <point x="602" y="347"/>
+      <point x="1012" y="783"/>
+      <point x="1439" y="1206" type="curve"/>
+    </contour>
+    <contour>
+      <point x="1334" y="634" type="line"/>
+      <point x="1343" y="634"/>
+      <point x="1349" y="629"/>
+      <point x="1349" y="618" type="curve"/>
+      <point x="1349" y="587"/>
+      <point x="1314" y="519"/>
+      <point x="1188" y="320" type="curve"/>
+      <point x="1306" y="246" type="line"/>
+      <point x="1446" y="466"/>
+      <point x="1495" y="552"/>
+      <point x="1495" y="629" type="curve"/>
+      <point x="1495" y="713"/>
+      <point x="1446" y="774"/>
+      <point x="1346" y="774" type="curve"/>
+      <point x="1185" y="774"/>
+      <point x="798" y="289"/>
+      <point x="624" y="95" type="curve"/>
+      <point x="726" y="2" type="line"/>
+      <point x="894" y="186"/>
+      <point x="1264" y="634"/>
+      <point x="1334" y="634" type="curve"/>
+    </contour>
+  </outline>
+</glyph>

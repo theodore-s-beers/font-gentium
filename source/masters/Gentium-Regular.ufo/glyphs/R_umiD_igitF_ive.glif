@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<glyph name="RumiDigitFive" format="2">
+  <advance width="1075"/>
+  <unicode hex="10E64"/>
+  <note>Generated from Noto Sans Symbols 2 v2.008 Rumi SVG source (SIL OFL 1.1); edit the SVG source, not this GLIF.</note>
+  <outline>
+    <contour>
+      <point x="785" y="760" type="line"/>
+      <point x="669" y="838" type="line"/>
+      <point x="140" y="57" type="line"/>
+      <point x="255" y="-20" type="line"/>
+    </contour>
+    <contour>
+      <point x="975" y="777" type="line"/>
+      <point x="956" y="915" type="line"/>
+      <point x="346" y="833" type="line"/>
+      <point x="507" y="1151" type="line"/>
+      <point x="383" y="1215" type="line"/>
+      <point x="100" y="660" type="line"/>
+    </contour>
+  </outline>
+</glyph>

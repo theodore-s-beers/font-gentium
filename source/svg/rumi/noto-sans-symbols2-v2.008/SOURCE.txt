@@ -1,0 +1,6 @@
+Noto Sans Symbols 2 v2.008
+Source: https://github.com/notofonts/symbols
+Commit: 25b00f0d3f40873a005287514ba2a48558655314
+Glyphs: U+10E60..U+10E7E from sources/NotoSansSymbols2.glyphspackage
+Copyright 2022 The Noto Project Authors
+License: SIL Open Font License 1.1; see OFL-NOTO.txt

@@ -1,0 +1,19 @@
+name: gentium-smith
+
+services:
+  smith:
+    image: ghcr.io/silnrsi/smith:latest
+    platform: linux/amd64
+    init: true
+    stdin_open: true
+    tty: true
+    working_dir: /smith
+    volumes:
+      - type: bind
+        source: ../..
+        target: /smith
+    ulimits:
+      nproc: 65535
+      nofile:
+        soft: 30000
+        hard: 60000

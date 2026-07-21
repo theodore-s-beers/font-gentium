@@ -18,7 +18,7 @@
         </axis>
     </axes>
     <sources>
-        <source familyname="Gentium" filename="masters/Gentium-Regular.ufo" name="Gentium Regular" stylename="Regular">
+        <source familyname="GentiRumi" filename="masters/Gentium-Regular.ufo" name="GentiRumi Regular" stylename="Regular">
             <lib copy="1" />
             <groups copy="1" />
             <features copy="1" />
@@ -29,7 +29,7 @@
                 <dimension name="custom" xvalue="0.000000" />
             </location>
         </source>
-        <source familyname="Gentium" filename="masters/Gentium-ExtraBold.ufo" name="Gentium ExtraBold" stylename="ExtraBold">
+        <source familyname="GentiRumi" filename="masters/Gentium-ExtraBold.ufo" name="GentiRumi ExtraBold" stylename="ExtraBold">
             <location>
                 <dimension name="weight" xvalue="800.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -38,7 +38,7 @@
         </source>
     </sources>
     <instances>
-        <instance familyname="Gentium Book" filename="instances/GentiumBook-Regular.ufo" name="Gentium Book Regular" stylemapfamilyname="Gentium Book" stylemapstylename="regular" stylename="Regular" postscriptfontname="GentiumBook-Regular">
+        <instance familyname="GentiRumi Book" filename="instances/GentiumBook-Regular.ufo" name="GentiRumi Book Regular" stylemapfamilyname="GentiRumi Book" stylemapstylename="regular" stylename="Regular" postscriptfontname="GentiRumiBook-Regular">
             <location>
                 <dimension name="weight" xvalue="500.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -47,7 +47,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium Book" filename="instances/GentiumBook-Medium.ufo" name="Gentium Book Medium" stylemapfamilyname="Gentium Book Medium" stylemapstylename="regular" stylename="Medium" postscriptfontname="GentiumBook-Medium">
+        <instance familyname="GentiRumi Book" filename="instances/GentiumBook-Medium.ufo" name="GentiRumi Book Medium" stylemapfamilyname="GentiRumi Book Medium" stylemapstylename="regular" stylename="Medium" postscriptfontname="GentiRumiBook-Medium">
             <location>
                 <dimension name="weight" xvalue="600.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -56,7 +56,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium Book" filename="instances/GentiumBook-SemiBold.ufo" name="Gentium Book SemiBold" stylemapfamilyname="Gentium Book SemiBold" stylemapstylename="regular" stylename="SemiBold" postscriptfontname="GentiumBook-SemiBold">
+        <instance familyname="GentiRumi Book" filename="instances/GentiumBook-SemiBold.ufo" name="GentiRumi Book SemiBold" stylemapfamilyname="GentiRumi Book SemiBold" stylemapstylename="regular" stylename="SemiBold" postscriptfontname="GentiRumiBook-SemiBold">
             <location>
                 <dimension name="weight" xvalue="700.000000" />
                 <dimension name="width" xvalue="100.000000" />
@@ -65,7 +65,7 @@
             <info />
             <kerning />
         </instance>
-        <instance familyname="Gentium Book" filename="instances/GentiumBook-Bold.ufo" name="Gentium Book Bold" stylemapfamilyname="Gentium Book" stylemapstylename="bold" stylename="Bold" postscriptfontname="GentiumBook-Bold">
+        <instance familyname="GentiRumi Book" filename="instances/GentiumBook-Bold.ufo" name="GentiRumi Book Bold" stylemapfamilyname="GentiRumi Book" stylemapstylename="bold" stylename="Bold" postscriptfontname="GentiRumiBook-Bold">
             <location>
                 <dimension name="weight" xvalue="800.000000" />
                 <dimension name="width" xvalue="100.000000" />

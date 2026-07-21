@@ -7,11 +7,12 @@
   <key>capHeight</key>
   <integer>1260</integer>
   <key>copyright</key>
-  <string>Copyright (c) 2003-2026 SIL Global</string>
+  <string>Copyright (c) 2003-2026 SIL Global
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)</string>
   <key>descender</key>
   <integer>-550</integer>
   <key>familyName</key>
-  <string>Gentium</string>
+  <string>GentiRumi</string>
   <key>italicAngle</key>
   <integer>-8</integer>
   <key>openTypeHeadCreated</key>
@@ -77,19 +78,20 @@ TERMINATION
 This license becomes null and void if any of the above conditions are not met.
 
 DISCLAIMER
-THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.</string>
+THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT OF COPYRIGHT, PATENT, TRADEMARK, OR OTHER RIGHT. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, INCLUDING ANY GENERAL, SPECIAL, INDIRECT, INCIDENTAL, OR CONSEQUENTIAL DAMAGES, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF THE USE OR INABILITY TO USE THE FONT SOFTWARE OR FROM OTHER DEALINGS IN THE FONT SOFTWARE.
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)</string>
   <key>openTypeNameLicenseURL</key>
   <string>https://openfontlicense.org</string>
   <key>openTypeNameManufacturer</key>
-  <string>SIL Global</string>
+  <string>GentiRumi project</string>
   <key>openTypeNameManufacturerURL</key>
-  <string>https://www.sil.org/</string>
+  <string>https://github.com/theodore-s-beers/font-gentium</string>
   <key>openTypeNamePreferredFamilyName</key>
-  <string>Gentium</string>
+  <string>GentiRumi</string>
   <key>openTypeNamePreferredSubfamilyName</key>
   <string>ExtraBold Italic</string>
   <key>openTypeNameUniqueID</key>
-  <string>SIL Global: Gentium ExtraBold Italic: 2026</string>
+  <string>GentiRumi project: GentiRumi ExtraBold Italic: 2026</string>
   <key>openTypeNameVersion</key>
   <string>Version 7.090</string>
   <key>openTypeOS2CodePageRanges</key>
@@ -206,7 +208,7 @@ THE FONT SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR 
     <integer>1317</integer>
   </array>
   <key>postscriptFontName</key>
-  <string>Gentium-ExtraBoldItalic</string>
+  <string>GentiRumi-ExtraBoldItalic</string>
   <key>postscriptOtherBlues</key>
   <array>
     <integer>-500</integer>

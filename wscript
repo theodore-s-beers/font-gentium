@@ -6,9 +6,11 @@ DOCDIR = ["documentation", "web"]
 
 STANDARDS = 'references/CI_861'
 
-APPNAME = 'Gentium'
-sourcefontfamily = APPNAME
-DEBPKG = 'fonts-sil-gentium'
+APPNAME = 'GentiRumi'
+# Keep upstream source filenames while presenting the derivative under its own
+# OFL-compliant family name.
+sourcefontfamily = 'Gentium'
+DEBPKG = 'fonts-gentirumi'
 
 TESTDIR = ["tests", "../font-lcg-private/tests"]
 
@@ -30,7 +32,7 @@ cmds.append(cmd('${TTFAUTOHINT} -n -W --reference=../source/autohinting/GentiumA
 for dspace in ('Roman', 'Italic'):
     designspace('source/' + sourcefontfamily + dspace + '.designspace',
                 target = process('${DS:FILENAME_BASE}.ttf', *cmds),
-                instances = ['Gentium Regular'] if '--quick' in opts else None,
+                instances = ['GentiRumi Regular'] if '--quick' in opts else None,
 #                classes = 'source/${DS:FAMILYNAME_NOSPC}_classes.xml', #fails for Book fonts
                 classes = 'source/classes.xml',
                 opentype = fea('source/${DS:FILENAME_BASE}.fea',
@@ -50,7 +52,7 @@ for dspace in ('Roman', 'Italic'):
 #                pdf=fret(params = '-r -oi')
                 )
 
-bookpackage = package(appname = "GentiumBook", docdir = {"documentation": "documentation", "web_book": "web"})
+bookpackage = package(appname = "GentiRumiBook", docdir = {"documentation": "documentation", "web_book": "web"})
 bookfamily = "GentiumBook"
 
 getufoinfo('source/masters/' + sourcefontfamily + '-Regular' + '.ufo', bookpackage)
